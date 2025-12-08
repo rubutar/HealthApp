@@ -48,9 +48,6 @@ healthApp/
 ├── iOSApp/
 ├── WatchApp/
 ├── WidgetExtension/
-│   ├── CircularGauge.swift
-│   ├── CornerGauge.swift
-│   └── TimelineProvider.swift
-├── Shared/
-│   └── AppGroupStorage.swift
+│   ├── HealthAppWidget.swift
+│   └── HealthAppWidgetBundle.swift
 └── README.md
